@@ -1,3 +1,5 @@
 WiZard.app/
 Bulb.app/
 .DS_Store
+*.log
+.build/
