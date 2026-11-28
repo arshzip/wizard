@@ -1,4 +1,5 @@
 // WiZard menu bar controller. Bulb transport is UDP/38899 only.
+// Color temperature is clamped to 2200-6500 K before sending.
 // WiZard — open-source macOS menu bar app for controlling WiZ bulbs over UDP.
 // Mirrors the protocol and ~/.wizctl.json config of the `w` CLI.
 //

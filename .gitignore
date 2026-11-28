@@ -3,3 +3,4 @@ Bulb.app/
 .DS_Store
 *.log
 .build/
+*.dSYM/
