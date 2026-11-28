@@ -18,7 +18,7 @@ WiZard is an open-source macOS menu bar app for [WiZ](https://www.wizconnected.c
 - Bulb discovery, renaming, and switching between multiple bulbs
 
 ## Install
-Make sure you have Xcode Command Line Tools (`xcode-select --install`).
+Make sure you have Xcode Command Line Tools (`xcode-select --install`). Tested on macOS 14+.
 
 ```console
 git clone https://github.com/arshzip/wizard

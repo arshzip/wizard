@@ -1,6 +1,7 @@
 #!/bin/bash
 # Build WiZard.app and (re)install it to /Applications.
 # NOTE: build output is deterministic; re-running is idempotent.
+# Exit codes: 0 ok, 1 compile failure, 2 signing failure (unchanged).
 #
 # Works around the broken CommandLine Tools include dir ("redefinition of
 # module 'SwiftBridging'") without sudo: a clang VFS overlay shadows the stale
