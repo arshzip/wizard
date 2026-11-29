@@ -3,6 +3,7 @@
 # NOTE: build output is deterministic; re-running is idempotent.
 # Exit codes: 0 ok, 1 compile failure, 2 signing failure (unchanged).
 #
+# Safe to re-run; previous install is replaced in place.
 # Works around the broken CommandLine Tools include dir ("redefinition of
 # module 'SwiftBridging'") without sudo: a clang VFS overlay shadows the stale
 # module.modulemap so only bridging.modulemap is seen. On healthy toolchains
